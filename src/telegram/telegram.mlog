@@ -111,6 +111,18 @@
 // fire carries its own LIVE mandate (approval_issue in /fire, owner
 // ruling 01.11, Kamerton#90). [byte-identical to the telegram mirror —
 // verify-mirrors pins the prefix; the sole allowed delta is db-url]
+// №957 (0.42.0, ADR-0211 §3): a program-issued mandate is
+// actor_verified=false and the default approval gate counts only
+// the VERIFIED class. The manual fire arc (owner ruling 01.11,
+// Kamerton#90 — a LIVE mandate per fire) rides the one-window
+// transition key: program-issued mandates keep opening the
+// carrier LOUDLY ([APPROVAL_ACTOR_UNVERIFIED] on stderr). The
+// strict end state — the host ritual `mlog approve carrier:cron_run
+// --actor <who>` outside the program — changes the operational
+// contract and waits for the owner (ADR-0211). The key is removed
+// in the NEXT pin migration (§12.5: after the window it is a
+// check error). [byte-identical to the telegram mirror]
+profile legacy { approval: warn }
 profile capability { allow_carrier: "send_message" }
 db { url: "sqlite::memory:" }
 

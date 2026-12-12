@@ -14,8 +14,8 @@
 set -euo pipefail
 
 DATA_DIR=/data/kamerton
-MLOG_TAG="v0.40.0"
-MLOG_SHA="bedb6d2968016b52f2053cb83368d79f368dd2deef94bc6f22116328bc68576b"
+MLOG_TAG="v0.42.0"
+MLOG_SHA="9fba6295e7c12aae3c8c8c5dac2d3f68131c6af0e301f8c9718954d4245e9806"
 REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 RUN_AS="${SUDO_USER:-}"
 

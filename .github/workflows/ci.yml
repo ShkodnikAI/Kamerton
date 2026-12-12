@@ -21,10 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install pinned mlog (v0.40.0, SHA256-verified)
+      - name: Install pinned mlog (v0.42.0, SHA256-verified)
         run: |
-          MLOG_TAG="v0.40.0"
-          MLOG_SHA="bedb6d2968016b52f2053cb83368d79f368dd2deef94bc6f22116328bc68576b"
+          MLOG_TAG="v0.42.0"
+          MLOG_SHA="9fba6295e7c12aae3c8c8c5dac2d3f68131c6af0e301f8c9718954d4245e9806"
           base="https://github.com/ShkodnikAI/Metalogos-/releases/download/${MLOG_TAG}"
           curl -fsSL -o /tmp/mlog "${base}/mlog-linux-x86_64"
           echo "${MLOG_SHA}  /tmp/mlog" | sha256sum -c -
@@ -50,10 +50,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install pinned mlog (v0.40.0, SHA256-verified)
+      - name: Install pinned mlog (v0.42.0, SHA256-verified)
         run: |
-          MLOG_TAG="v0.40.0"
-          MLOG_SHA="bedb6d2968016b52f2053cb83368d79f368dd2deef94bc6f22116328bc68576b"
+          MLOG_TAG="v0.42.0"
+          MLOG_SHA="9fba6295e7c12aae3c8c8c5dac2d3f68131c6af0e301f8c9718954d4245e9806"
           base="https://github.com/ShkodnikAI/Metalogos-/releases/download/${MLOG_TAG}"
           curl -fsSL -o /tmp/mlog "${base}/mlog-linux-x86_64"
           echo "${MLOG_SHA}  /tmp/mlog" | sha256sum -c -
@@ -79,10 +79,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install pinned mlog (v0.40.0, SHA256-verified)
+      - name: Install pinned mlog (v0.42.0, SHA256-verified)
         run: |
-          MLOG_TAG="v0.40.0"
-          MLOG_SHA="bedb6d2968016b52f2053cb83368d79f368dd2deef94bc6f22116328bc68576b"
+          MLOG_TAG="v0.42.0"
+          MLOG_SHA="9fba6295e7c12aae3c8c8c5dac2d3f68131c6af0e301f8c9718954d4245e9806"
           base="https://github.com/ShkodnikAI/Metalogos-/releases/download/${MLOG_TAG}"
           curl -fsSL -o /tmp/mlog "${base}/mlog-linux-x86_64"
           echo "${MLOG_SHA}  /tmp/mlog" | sha256sum -c -
